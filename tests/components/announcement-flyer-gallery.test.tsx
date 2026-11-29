@@ -20,7 +20,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/holiday-closure.jpg',
     alt: 'The gym is closed on Thanksgiving Day.',
     title: 'Holiday Closure',
-    tag: 'Closure',
     date: 'November 26',
     category: 'Closures',
     width: 1200,
@@ -31,7 +30,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/open-mat-night.jpg',
     alt: 'Open mat night, Friday at 7 PM, all belts welcome.',
     title: 'Open Mat Night',
-    tag: 'BJJ',
     date: 'Every Friday',
     category: 'Events',
     width: 1200,
@@ -42,7 +40,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/summer-special.jpg',
     alt: 'Summer special: $60 to get started.',
     title: 'Summer Special',
-    tag: 'Karate',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1200,
@@ -53,7 +50,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/beginner-special.jpg',
     alt: 'Two students grappling in blue and white gis.',
     title: 'Beginner Special',
-    tag: 'BJJ',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1200,
@@ -290,6 +286,37 @@ describe('AnnouncementFlyerGallery', () => {
       const body = heading.parentElement!;
       expect(body.querySelectorAll('p, li, dd')).toHaveLength(0);
       expect(body).toHaveTextContent(/^Holiday ClosureNovember 26View/);
+    });
+
+    // A line such as who may attend is part of what the flyer says, so it
+    // reads on the card after the ages and before any timetable, and the
+    // lightbox carries it in the same place.
+    it('renders a flyer note as page text and reads it into the enlarged view', async () => {
+      const user = userEvent.setup();
+      render(
+        <AnnouncementFlyerGallery
+          flyers={[
+            {
+              ...flyers[1],
+              id: 'members-night',
+              title: 'Members Night',
+              notes: ['Members & guests only'],
+              schedule: [{ day: 'Thursday, December 17', classes: ['8:10 - 9:10 PM'] }],
+            },
+          ]}
+        />,
+      );
+      const body = card('Members Night').getByRole('heading', {
+        name: 'Members Night',
+      }).parentElement!;
+      expect(body).toHaveTextContent(
+        /^Members NightMembers & guests onlyThursday, December 178:10 - 9:10 PMEvery FridayView/,
+      );
+
+      await user.click(screen.getByRole('button', { name: 'Enlarge Members Night' }));
+      expect(screen.getByRole('dialog')).toHaveAccessibleDescription(
+        'Members & guests only. Thursday, December 17: 8:10 - 9:10 PM. Every Friday',
+      );
     });
 
     it('renders a schedule flyer as one labelled class list per day, in order', () => {

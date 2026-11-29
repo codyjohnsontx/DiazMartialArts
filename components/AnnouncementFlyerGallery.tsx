@@ -15,7 +15,6 @@ export type AnnouncementFlyer = {
   src: string;
   alt: string;
   title: string;
-  tag: string;
   /**
    * When the flyer runs, as the card's date row prints it. A promo that names
    * no expiry says `NO_END_DATE`, which is a statement that there is nothing to
@@ -32,7 +31,7 @@ export type AnnouncementFlyer = {
    */
   width: number;
   height: number;
-  // The five fields below are what the flyer prints, structured so the card can
+  // The fields below are what the flyer prints, structured so the card can
   // say it as page text under the title: a phone visitor reads the price
   // without opening the image, a screen reader gets it as text rather than
   // through the alt, and a search engine can index it. Each is transcribed from
@@ -58,6 +57,12 @@ export type AnnouncementFlyer = {
   /** The age brackets the flyer prints, one line per entry, or no field. */
   ages?: [string, ...string[]];
   /**
+   * Any other line the flyer prints that a visitor acts on and no field here
+   * carries - who may attend, which timetable applies - one line per entry,
+   * as the flyer words it.
+   */
+  notes?: [string, ...string[]];
+  /**
    * Set when the flyer prints "call to make an appointment" above the gym line;
    * the card then renders site.phone and site.phoneHref.
    *
@@ -70,9 +75,10 @@ export type AnnouncementFlyer = {
    */
   callForAppointment?: boolean;
   /**
-   * The classes a schedule flyer lists, one entry per day in the flyer's
-   * order, each class as the flyer prints it. A timetable is the whole
-   * message of such a flyer, so the card renders it as page text rather than
+   * The classes a schedule flyer lists, or the events a month calendar
+   * prints in its day boxes, one entry per day in the flyer's order, each
+   * line as the flyer prints it. A timetable is the whole message of such a
+   * flyer, so the card renders it as page text rather than
    * leaving it as pixels a phone visitor has to zoom into and a screen reader
    * cannot read at all.
    */
@@ -82,7 +88,10 @@ export type AnnouncementFlyer = {
 export type FlyerScheduleDay = {
   /** The day as the card prints it, e.g. "Monday, November 23". */
   day: string;
-  /** Each class with its start time, e.g. "7:00 AM BJJ". */
+  /**
+   * Each class with its start time, e.g. "7:00 AM BJJ", or each event a
+   * calendar prints for that day, e.g. "Closed Christmas Eve".
+   */
   classes: [string, ...string[]];
 };
 
@@ -106,12 +115,16 @@ const CALL_LABEL = 'Call to make an appointment:';
  * the description says the same words as plain text.
  */
 function offerParts(flyer: AnnouncementFlyer) {
-  const { priceUsd, priceNote, includes, ages, callForAppointment } = flyer;
+  const { priceUsd, priceNote, includes, ages, notes, callForAppointment } = flyer;
   const amount = priceUsd === undefined ? null : formatPriceUsd(priceUsd);
 
   return {
     price: amount && priceNote ? `${amount} ${priceNote}` : amount,
-    details: [...(includes ? [`Includes ${formatList(includes)}`] : []), ...(ages ?? [])],
+    details: [
+      ...(includes ? [`Includes ${formatList(includes)}`] : []),
+      ...(ages ?? []),
+      ...(notes ?? []),
+    ],
     call: callForAppointment ? CALL_LABEL : null,
   };
 }
@@ -143,10 +156,10 @@ function flyerOfferDescription(flyer: AnnouncementFlyer): string {
 }
 
 /**
- * The flyer's offer as page text: price, what it includes, ages, the phone
- * line and any class timetable, in that order, each present only when the
- * flyer prints it. A flyer that prints none of them renders no block at all,
- * so nothing sits empty between the title and the date row.
+ * The flyer's offer as page text: price, what it includes, ages, any other
+ * notes, the phone line and any class timetable, in that order, each present
+ * only when the flyer prints it. A flyer that prints none of them renders no
+ * block at all, so nothing sits empty between the title and the date row.
  */
 function FlyerDetails({ flyer }: { flyer: AnnouncementFlyer }) {
   const { price, details, call } = offerParts(flyer);
@@ -375,9 +388,6 @@ export function AnnouncementFlyerGallery({ flyers }: AnnouncementFlyerGalleryPro
                     />
                   </span>
                 )}
-                <span className="absolute left-3.5 top-3.5 bg-sand px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-ember">
-                  {flyer.tag}
-                </span>
               </button>
               <p id={`${flyer.id}-description`} className="sr-only">
                 {flyer.alt}
@@ -392,12 +402,12 @@ export function AnnouncementFlyerGallery({ flyers }: AnnouncementFlyerGalleryPro
                   {flyer.title}
                 </h3>
                 <FlyerDetails flyer={flyer} />
-                <div className="mt-2 flex items-center justify-between">
+                <div className="mt-2 flex items-center justify-between gap-3">
                   <span className="text-xs font-semibold text-black/60">{flyer.date}</span>
                   <button
                     type="button"
                     onClick={() => openFlyer(flyer.id)}
-                    className="text-xs font-bold uppercase tracking-[0.06em] text-ember hover:text-[#941f15]"
+                    className="shrink-0 whitespace-nowrap text-xs font-bold uppercase tracking-[0.06em] text-ember hover:text-[#941f15]"
                   >
                     View →
                   </button>

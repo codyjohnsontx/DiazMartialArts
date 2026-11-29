@@ -70,19 +70,60 @@ export type UpcomingItem = {
 // day after, and stays listed until that day is over at the gym, while a timed
 // entry with an `end` finishes at that exact time.
 //
-// Current entry: taken from the Thanksgiving week holiday schedule flyer on
-// /announcements (public/announcements/thanksgiving-week-2026.jpg), which
-// prints class times for Monday 23 through Wednesday 25 November 2026 and
-// nothing about Thursday onwards. It is all-day because it stands for the
-// whole holiday timetable rather than one class, and its notes point to the
-// announcement, which carries the times, rather than copying them here.
+// Current entries: taken from the December 2026 flyers on /announcements
+// (public/announcements/), each from the image it names. Fite Nite prints a
+// clock time, so its three nights are timed, at the gym's winter offset; the
+// rest print dates only and are all-day. The Christmas closure comes from the
+// December 2026 calendar, the one source that prints it. The Gold Stripe entry
+// spans the 16th and 17th, as both its flyer and the calendar do.
 export const upcomingItems: UpcomingItem[] = [
   {
-    id: 'thanksgiving-week-2026',
-    title: 'Thanksgiving Week Holiday Schedule',
-    start: '2026-11-23T00:00:00Z',
-    end: '2026-11-25T00:00:00Z',
+    id: 'gold-stripe-performance-2026',
+    title: 'Gold Stripe Performance',
+    start: '2026-12-16T00:00:00Z',
+    end: '2026-12-17T00:00:00Z',
     allDay: true,
-    notes: 'Class times for Monday through Wednesday are posted on the Announcements page.',
+  },
+  {
+    id: 'fite-nite-2026-12-17',
+    title: 'Fite Nite',
+    start: '2026-12-17T20:10:00-06:00',
+    end: '2026-12-17T21:10:00-06:00',
+    notes: 'DMA students & special guest only.',
+  },
+  {
+    id: 'fite-nite-2026-12-22',
+    title: 'Fite Nite',
+    start: '2026-12-22T19:00:00-06:00',
+    end: '2026-12-22T20:00:00-06:00',
+    notes: 'DMA students & special guest only.',
+  },
+  {
+    id: 'christmas-closed-2026',
+    title: 'Closed for Christmas',
+    start: '2026-12-24T00:00:00Z',
+    end: '2026-12-26T00:00:00Z',
+    allDay: true,
+  },
+  {
+    id: 'fite-nite-2026-12-29',
+    title: 'Fite Nite',
+    start: '2026-12-29T19:00:00-06:00',
+    end: '2026-12-29T20:00:00-06:00',
+    notes: 'DMA students & special guest only.',
+  },
+  {
+    id: 'new-year-closed-2026',
+    title: 'Closed for New Year',
+    start: '2026-12-31T00:00:00Z',
+    end: '2027-01-02T00:00:00Z',
+    allDay: true,
+  },
+  {
+    id: 'open-for-classes-2027',
+    title: 'Open for Classes',
+    start: '2027-01-04T00:00:00Z',
+    allDay: true,
+    notes: 'Regular schedule.',
   },
 ];
