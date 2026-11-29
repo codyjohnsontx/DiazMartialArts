@@ -31,7 +31,7 @@ export type AnnouncementFlyer = {
    */
   width: number;
   height: number;
-  // The six fields below are what the flyer prints, structured so the card can
+  // The fields below are what the flyer prints, structured so the card can
   // say it as page text under the title: a phone visitor reads the price
   // without opening the image, a screen reader gets it as text rather than
   // through the alt, and a search engine can index it. Each is transcribed from
