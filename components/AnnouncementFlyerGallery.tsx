@@ -389,9 +389,6 @@ export function AnnouncementFlyerGallery({ flyers }: AnnouncementFlyerGalleryPro
                     />
                   </span>
                 )}
-                <span className="absolute left-3.5 top-3.5 bg-sand px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-ember">
-                  {flyer.tag}
-                </span>
               </button>
               <p id={`${flyer.id}-description`} className="sr-only">
                 {flyer.alt}
@@ -406,12 +403,20 @@ export function AnnouncementFlyerGallery({ flyers }: AnnouncementFlyerGalleryPro
                   {flyer.title}
                 </h3>
                 <FlyerDetails flyer={flyer} />
-                <div className="mt-2 flex items-center justify-between">
+                {/*
+                  The tag sits in this row rather than over the image, where it
+                  covered whatever the flyer printed in its top-left corner -
+                  on the December 2026 calendar, the gym's address block.
+                */}
+                <div className="mt-2 flex items-center justify-between gap-3">
                   <span className="text-xs font-semibold text-black/60">{flyer.date}</span>
+                  <span className="ml-auto shrink-0 bg-sand px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-ember">
+                    {flyer.tag}
+                  </span>
                   <button
                     type="button"
                     onClick={() => openFlyer(flyer.id)}
-                    className="text-xs font-bold uppercase tracking-[0.06em] text-ember hover:text-[#941f15]"
+                    className="shrink-0 whitespace-nowrap text-xs font-bold uppercase tracking-[0.06em] text-ember hover:text-[#941f15]"
                   >
                     View →
                   </button>
