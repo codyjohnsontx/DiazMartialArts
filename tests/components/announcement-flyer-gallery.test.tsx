@@ -292,6 +292,37 @@ describe('AnnouncementFlyerGallery', () => {
       expect(body).toHaveTextContent(/^Holiday ClosureNovember 26View/);
     });
 
+    // A line such as who may attend is part of what the flyer says, so it
+    // reads on the card after the ages and before any timetable, and the
+    // lightbox carries it in the same place.
+    it('renders a flyer note as page text and reads it into the enlarged view', async () => {
+      const user = userEvent.setup();
+      render(
+        <AnnouncementFlyerGallery
+          flyers={[
+            {
+              ...flyers[1],
+              id: 'members-night',
+              title: 'Members Night',
+              notes: ['Members & guests only'],
+              schedule: [{ day: 'Thursday, December 17', classes: ['8:10 - 9:10 PM'] }],
+            },
+          ]}
+        />,
+      );
+      const body = card('Members Night').getByRole('heading', {
+        name: 'Members Night',
+      }).parentElement!;
+      expect(body).toHaveTextContent(
+        /^Members NightMembers & guests onlyThursday, December 178:10 - 9:10 PMEvery FridayView/,
+      );
+
+      await user.click(screen.getByRole('button', { name: 'Enlarge Members Night' }));
+      expect(screen.getByRole('dialog')).toHaveAccessibleDescription(
+        'Members & guests only. Thursday, December 17: 8:10 - 9:10 PM. Every Friday',
+      );
+    });
+
     it('renders a schedule flyer as one labelled class list per day, in order', () => {
       render(
         <AnnouncementFlyerGallery

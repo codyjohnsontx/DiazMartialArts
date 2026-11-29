@@ -6,8 +6,9 @@ import { NO_END_DATE } from '@/content/announcements';
 import { pageMetadata } from '@/lib/seo';
 
 // Every entry below is transcribed from the flyer image it points at. The
-// price, the words printed beside it, what it includes and the ages go in the
-// structured fields (`priceUsd`, `priceNote`, `includes`, `ages`), which the
+// price, the words printed beside it, what it includes, the ages and any other
+// line a visitor acts on go in the structured fields (`priceUsd`, `priceNote`,
+// `includes`, `ages`, `notes`), which the
 // card renders as page text under the title; a field is left off when the
 // flyer does not print it. The phone number is the exception and is NOT
 // transcribed: every flyer that prints one prints the gym line, which
@@ -15,15 +16,20 @@ import { pageMetadata } from '@/lib/seo';
 // the card renders that single source. A flyer printing a different number
 // would need its own explicit entry and a comment saying why.
 // `alt` describes the picture, since the offer no longer has to travel through
-// it. The three specials carry no start date or expiry, so none is claimed
+// it. The three specials and the birthday discount carry no start date or expiry, so none is claimed
 // for them - `NO_END_DATE` says so rather than guessing a run.
 //
-// The Thanksgiving week flyer prints Monday-Wednesday 23-25 November and says
-// nothing about Thursday onwards, so neither does its entry. Its class names
-// are the flyer's own short names, except "HagAnaH", which takes the site's
-// spelling (and the flyer's own on Tuesday). It retires after 25 November,
-// when its content/upcoming.ts entry turns tests/unit/upcoming-content.test.ts
-// red.
+// The December 2026 calendar's day boxes go in `schedule`, one entry per day
+// that prints something, with the weekday its column gives. Its side panel's
+// January 2027 notes are one more entry, and its birthday list is not
+// transcribed: only the discount line under it is, because the names are
+// students' and the image already carries them as sent. "During you B-Day
+// Month" takes "your", "Schedule Subject Change" reads as the "subject to
+// change" it means, and the Gold Stripe flyer's "17h" takes "17th".
+//
+// Where a flyer and the calendar disagree, each entry says what its own image
+// prints: the Gold Stripe flyer prints December 16 and 17, while the calendar
+// marks Stripe Testing on the 16th only and Fite Nite BJJ on the 17th.
 //
 // A dated flyer retires once its day has passed, and four places move with
 // it: its entry here, its image in public/announcements/, its entry in
@@ -34,53 +40,108 @@ import { pageMetadata } from '@/lib/seo';
 // run on a correct change.
 const flyers: AnnouncementFlyer[] = [
   {
-    id: 'thanksgiving-week-2026',
-    src: '/announcements/thanksgiving-week-2026.jpg',
-    alt: 'Three-column class list for Monday November 23rd, Tuesday November 24th and Wednesday November 25th, above a Happy Thanksgiving graphic with autumn leaves and two pumpkins.',
-    title: 'Thanksgiving Week Holiday Schedule',
-    tag: 'Holiday',
-    date: 'Monday-Wednesday, November 23-25, 2026',
+    id: 'december-2026-calendar',
+    src: '/announcements/december-2026-calendar.jpg',
+    alt: 'December 2026 calendar grid for Diaz Martial Arts with event notes and holiday pictures in the day boxes, string lights and the school crest across the top, and a side panel with a December birthdays list, a birthday-month discount and January 2027 notes.',
+    title: 'December 2026 Calendar',
+    tag: 'Calendar',
+    date: 'December 2026',
     category: 'Events',
     width: 1650,
     height: 1275,
     schedule: [
+      { day: 'Wednesday, December 9', classes: ['Black Belt Excellence Sheets Due'] },
+      { day: 'Thursday, December 10', classes: ['Black Belt Excellence Sheets Due'] },
+      { day: 'Wednesday, December 16', classes: ['Stripe Testing (Gold Stripe)'] },
+      { day: 'Thursday, December 17', classes: ['Fite Nite BJJ'] },
+      { day: 'Friday, December 18', classes: ['No IPTT'] },
+      { day: 'Saturday, December 19', classes: ['No IPTT'] },
+      { day: 'Monday, December 21', classes: ['Holiday Schedule'] },
+      { day: 'Tuesday, December 22', classes: ['Holiday Schedule', 'Fite Nite'] },
+      { day: 'Wednesday, December 23', classes: ['Holiday Schedule'] },
+      { day: 'Thursday, December 24', classes: ['Closed Christmas Eve'] },
+      { day: 'Friday, December 25', classes: ['Closed Christmas'] },
+      { day: 'Saturday, December 26', classes: ['Closed'] },
+      { day: 'Monday, December 28', classes: ['Holiday Schedule'] },
+      { day: 'Tuesday, December 29', classes: ['Holiday Schedule', 'Fite Nite'] },
+      { day: 'Wednesday, December 30', classes: ['Holiday Schedule'] },
+      { day: 'Thursday, December 31', classes: ['Closed'] },
+      { day: 'Friday, January 1', classes: ['Closed'] },
+      { day: 'Saturday, January 2', classes: ['Closed'] },
+      { day: 'Happy Birthday', classes: ['20% off during your B-Day month'] },
       {
-        day: 'Monday, November 23',
+        day: 'January 2027',
         classes: [
-          '7:00 AM BJJ',
-          '10:00 AM FMA',
-          '11:00 AM MT / Boxing',
-          '12:00 PM BJJ',
-          '5:00 PM Kids & Adult',
-          '6:00 PM Haganah',
-          '7:00 PM MT / Boxing',
-        ],
-      },
-      {
-        day: 'Tuesday, November 24',
-        classes: [
-          '7:00 AM BJJ',
-          '10:00 AM FMA',
-          '11:00 AM MT / Boxing',
-          '5:00 PM Kids & Adult',
-          '6:00 PM Haganah',
-          '7:00 PM BJJ (Fite Nite)',
-        ],
-      },
-      {
-        day: 'Wednesday, November 25',
-        classes: [
-          '7:00 AM BJJ',
-          '10:00 AM FMA',
-          '11:00 AM MT / Boxing',
-          '12:00 PM BJJ',
-          '1:00 PM I.P.T.T.',
-          '5:00 PM Kids & Adult',
-          '6:00 PM Haganah',
-          '7:00 PM MT / Boxing',
+          '4th: Normal Schedule',
+          '4th: San Marcos Back to School',
+          '13th & 14th: Black Belt Excellence Sheets Due',
+          '27th & 28th: Black Stripe (Focus)',
+          'Schedule subject to change',
         ],
       },
     ],
+  },
+  {
+    id: 'gold-stripe-performance-2026',
+    src: '/announcements/gold-stripe-performance-2026.jpg',
+    alt: 'Orange flyer with three black silhouettes of martial artists kicking, under Gold Stripe in outlined white letters, with the dates below and a dictionary definition of performance along the bottom.',
+    title: 'Gold Stripe Performance',
+    tag: 'Testing',
+    date: 'December 16 & 17, 2026',
+    category: 'Testings',
+    width: 1650,
+    height: 1275,
+  },
+  {
+    id: 'fite-nite-december-2026',
+    src: '/announcements/fite-nite-december-2026.jpg',
+    alt: 'Cartoon of a muscular Santa Claus holding an elf in a choke in front of a holly wreath, lettered Santa Choke, beside the Fite Nite dates and times in red.',
+    title: 'Fite Nite',
+    tag: 'BJJ',
+    date: 'December 17, 22 & 29, 2026',
+    category: 'Events',
+    width: 1650,
+    height: 1275,
+    notes: ['DMA students & special guest only'],
+    schedule: [
+      { day: 'Thursday, December 17', classes: ['8:10 - 9:10 PM'] },
+      { day: 'Tuesday, December 22', classes: ['7:00 - 8:00 PM'] },
+      { day: 'Tuesday, December 29', classes: ['7:00 - 8:00 PM'] },
+    ],
+  },
+  {
+    id: 'new-year-closed-2026',
+    src: '/announcements/new-year-closed-2026.jpg',
+    alt: 'Silhouette of a runner leaping across the gap between two cliffs, from 2026 on the left to 2027 on the right, against a sunset, with the closure dates along the bottom.',
+    title: 'Closed for New Year',
+    tag: 'Closed',
+    date: 'December 31, 2026 - January 2, 2027',
+    category: 'Closures',
+    width: 1650,
+    height: 1275,
+  },
+  {
+    id: 'open-for-classes-2027',
+    src: '/announcements/open-for-classes-2027.jpg',
+    alt: 'Gold 2027 in leaf-patterned numerals above Happy New Year in black script, with Open For Classes and the date in gold lettering, inside a gold border.',
+    title: 'Open for Classes',
+    tag: 'New Year',
+    date: 'Monday, January 4, 2027',
+    category: 'Events',
+    width: 1650,
+    height: 1275,
+    notes: ['Times: Regular Schedule'],
+  },
+  {
+    id: 'happy-birthday-20-off',
+    src: '/announcements/happy-birthday-20-off.jpg',
+    alt: 'Happy Birthday in glossy multicoloured 3D letters with curled streamers, and a 20% Off sale badge in the lower left corner.',
+    title: 'Happy Birthday: 20% Off',
+    tag: 'Birthday',
+    date: NO_END_DATE,
+    category: 'Promos',
+    width: 1650,
+    height: 1275,
   },
   {
     id: 'back-to-school-special',

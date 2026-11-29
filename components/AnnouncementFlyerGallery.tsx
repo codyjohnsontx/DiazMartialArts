@@ -32,7 +32,7 @@ export type AnnouncementFlyer = {
    */
   width: number;
   height: number;
-  // The five fields below are what the flyer prints, structured so the card can
+  // The six fields below are what the flyer prints, structured so the card can
   // say it as page text under the title: a phone visitor reads the price
   // without opening the image, a screen reader gets it as text rather than
   // through the alt, and a search engine can index it. Each is transcribed from
@@ -58,6 +58,12 @@ export type AnnouncementFlyer = {
   /** The age brackets the flyer prints, one line per entry, or no field. */
   ages?: [string, ...string[]];
   /**
+   * Any other line the flyer prints that a visitor acts on and no field here
+   * carries - who may attend, which timetable applies - one line per entry,
+   * as the flyer words it.
+   */
+  notes?: [string, ...string[]];
+  /**
    * Set when the flyer prints "call to make an appointment" above the gym line;
    * the card then renders site.phone and site.phoneHref.
    *
@@ -70,9 +76,10 @@ export type AnnouncementFlyer = {
    */
   callForAppointment?: boolean;
   /**
-   * The classes a schedule flyer lists, one entry per day in the flyer's
-   * order, each class as the flyer prints it. A timetable is the whole
-   * message of such a flyer, so the card renders it as page text rather than
+   * The classes a schedule flyer lists, or the events a month calendar
+   * prints in its day boxes, one entry per day in the flyer's order, each
+   * line as the flyer prints it. A timetable is the whole message of such a
+   * flyer, so the card renders it as page text rather than
    * leaving it as pixels a phone visitor has to zoom into and a screen reader
    * cannot read at all.
    */
@@ -82,7 +89,10 @@ export type AnnouncementFlyer = {
 export type FlyerScheduleDay = {
   /** The day as the card prints it, e.g. "Monday, November 23". */
   day: string;
-  /** Each class with its start time, e.g. "7:00 AM BJJ". */
+  /**
+   * Each class with its start time, e.g. "7:00 AM BJJ", or each event a
+   * calendar prints for that day, e.g. "Closed Christmas Eve".
+   */
   classes: [string, ...string[]];
 };
 
@@ -106,12 +116,16 @@ const CALL_LABEL = 'Call to make an appointment:';
  * the description says the same words as plain text.
  */
 function offerParts(flyer: AnnouncementFlyer) {
-  const { priceUsd, priceNote, includes, ages, callForAppointment } = flyer;
+  const { priceUsd, priceNote, includes, ages, notes, callForAppointment } = flyer;
   const amount = priceUsd === undefined ? null : formatPriceUsd(priceUsd);
 
   return {
     price: amount && priceNote ? `${amount} ${priceNote}` : amount,
-    details: [...(includes ? [`Includes ${formatList(includes)}`] : []), ...(ages ?? [])],
+    details: [
+      ...(includes ? [`Includes ${formatList(includes)}`] : []),
+      ...(ages ?? []),
+      ...(notes ?? []),
+    ],
     call: callForAppointment ? CALL_LABEL : null,
   };
 }

@@ -49,8 +49,13 @@ test.describe('Schedule page', () => {
     }
 
     await expect(emptyState).toHaveCount(0);
-    for (const item of inWindow.slice(0, MAX_SHOWN_EVENTS)) {
-      await expect(section.getByText(item.title, { exact: true })).toBeVisible();
+    // A recurring event ships one entry per date under the same title, so count
+    // each title rather than expecting it once.
+    const shown = inWindow.slice(0, MAX_SHOWN_EVENTS).map((item) => item.title);
+    for (const title of new Set(shown)) {
+      const cards = section.getByText(title, { exact: true });
+      await expect(cards).toHaveCount(shown.filter((t) => t === title).length);
+      await expect(cards.first()).toBeVisible();
     }
   });
 });

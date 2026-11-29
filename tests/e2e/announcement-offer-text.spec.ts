@@ -75,14 +75,24 @@ const OFFER_LINES = [
   'Includes 16 oz gloves and two private lessons',
   // Both specials print "CALL TO MAKE AN APPOINTMENT" above the gym's number.
   'Call to make an appointment:',
-  // Thanksgiving week flyer: one heading per day it prints, plus the two
-  // classes that appear on a single day only. Retire with the flyer after
-  // 25 November 2026.
-  'Monday, November 23',
-  'Tuesday, November 24',
-  'Wednesday, November 25',
-  '7:00 PM BJJ (Fite Nite)',
-  '1:00 PM I.P.T.T.',
+  // December 2026 calendar: the first and last day boxes it prints, the
+  // closures, the birthday discount and one January note. None carries a "&",
+  // which the served HTML escapes. Retire with the calendar after 2 January
+  // 2027.
+  'Wednesday, December 9',
+  'Black Belt Excellence Sheets Due',
+  'Stripe Testing (Gold Stripe)',
+  'Closed Christmas Eve',
+  'Saturday, January 2',
+  '20% off during your B-Day month',
+  '4th: San Marcos Back to School',
+  // Fite Nite: "Time: 8:10 - 9:10 pm" on the 17th, "Time: 7 - 8 pm" on the
+  // 22nd and 29th, and who may attend. Retire after 29 December 2026.
+  '8:10 - 9:10 PM',
+  '7:00 - 8:00 PM',
+  'special guest only',
+  // Open for Classes: "Times: Regular Schedule". Retire after 4 January 2027.
+  'Times: Regular Schedule',
 ];
 
 test.describe('the announcements offer is served as text', () => {
