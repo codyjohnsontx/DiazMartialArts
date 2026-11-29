@@ -75,8 +75,7 @@ export type UpcomingItem = {
 // clock time, so its three nights are timed, at the gym's winter offset; the
 // rest print dates only and are all-day. The Christmas closure comes from the
 // December 2026 calendar, the one source that prints it. The Gold Stripe entry
-// spans the 16th and 17th because its flyer prints both, although the calendar
-// marks Stripe Testing on the 16th alone.
+// spans the 16th and 17th, as both its flyer and the calendar do.
 export const upcomingItems: UpcomingItem[] = [
   {
     id: 'gold-stripe-performance-2026',

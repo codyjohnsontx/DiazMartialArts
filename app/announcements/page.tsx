@@ -24,12 +24,12 @@ import { pageMetadata } from '@/lib/seo';
 // January 2027 notes are one more entry, and its birthday list is not
 // transcribed: only the discount line under it is, because the names are
 // students' and the image already carries them as sent. "During you B-Day
-// Month" takes "your", "Schedule Subject Change" reads as the "subject to
-// change" it means, and the Gold Stripe flyer's "17h" takes "17th".
+// Month" takes "your", and "Schedule Subject Change" reads as the "subject to
+// change" it means.
 //
-// Where a flyer and the calendar disagree, each entry says what its own image
-// prints: the Gold Stripe flyer prints December 16 and 17, while the calendar
-// marks Stripe Testing on the 16th only and Fite Nite BJJ on the 17th.
+// The calendar's arrow from the 16th's Stripe Testing box carries testing on
+// to the 17th, so it spans testing over the 16th and 17th, in agreement with
+// the Gold Stripe flyer.
 //
 // A dated flyer retires once its day has passed, and four places move with
 // it: its entry here, its image in public/announcements/, its entry in
@@ -44,7 +44,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/december-2026-calendar.jpg',
     alt: 'December 2026 calendar grid for Diaz Martial Arts with event notes and holiday pictures in the day boxes, string lights and the school crest across the top, and a side panel with a December birthdays list, a birthday-month discount and January 2027 notes.',
     title: 'December 2026 Calendar',
-    tag: 'Calendar',
     date: 'December 2026',
     category: 'Events',
     width: 1650,
@@ -53,7 +52,10 @@ const flyers: AnnouncementFlyer[] = [
       { day: 'Wednesday, December 9', classes: ['Black Belt Excellence Sheets Due'] },
       { day: 'Thursday, December 10', classes: ['Black Belt Excellence Sheets Due'] },
       { day: 'Wednesday, December 16', classes: ['Stripe Testing (Gold Stripe)'] },
-      { day: 'Thursday, December 17', classes: ['Fite Nite BJJ'] },
+      {
+        day: 'Thursday, December 17',
+        classes: ['Stripe Testing (Gold Stripe)', 'Fite Nite BJJ'],
+      },
       { day: 'Friday, December 18', classes: ['No IPTT'] },
       { day: 'Saturday, December 19', classes: ['No IPTT'] },
       { day: 'Monday, December 21', classes: ['Holiday Schedule'] },
@@ -86,7 +88,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/gold-stripe-performance-2026.jpg',
     alt: 'Orange flyer with three black silhouettes of martial artists kicking, under Gold Stripe in outlined white letters, with the dates below and a dictionary definition of performance along the bottom.',
     title: 'Gold Stripe Performance',
-    tag: 'Testing',
     date: 'December 16 & 17, 2026',
     category: 'Testings',
     width: 1650,
@@ -97,7 +98,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/fite-nite-december-2026.jpg',
     alt: 'Cartoon of a muscular Santa Claus holding an elf in a choke in front of a holly wreath, lettered Santa Choke, beside the Fite Nite dates and times in red.',
     title: 'Fite Nite',
-    tag: 'BJJ',
     date: 'December 17, 22 & 29, 2026',
     category: 'Events',
     width: 1650,
@@ -114,7 +114,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/new-year-closed-2026.jpg',
     alt: 'Silhouette of a runner leaping across the gap between two cliffs, from 2026 on the left to 2027 on the right, against a sunset, with the closure dates along the bottom.',
     title: 'Closed for New Year',
-    tag: 'Closed',
     date: 'December 31, 2026 - January 2, 2027',
     category: 'Closures',
     width: 1650,
@@ -125,7 +124,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/open-for-classes-2027.jpg',
     alt: 'Gold 2027 in leaf-patterned numerals above Happy New Year in black script, with Open For Classes and the date in gold lettering, inside a gold border.',
     title: 'Open for Classes',
-    tag: 'New Year',
     date: 'Monday, January 4, 2027',
     category: 'Events',
     width: 1650,
@@ -137,7 +135,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/happy-birthday-20-off.jpg',
     alt: 'Happy Birthday in glossy multicoloured 3D letters with curled streamers, and a 20% Off sale badge in the lower left corner.',
     title: 'Happy Birthday: 20% Off',
-    tag: 'Birthday',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1650,
@@ -148,7 +145,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/back-to-school-special.jpeg',
     alt: 'Cartoon flyer on notebook paper: a green dragon and two children in white karate uniforms, a backpack, and Back to School in big blue and red letters.',
     title: 'Back to School Special',
-    tag: 'Kids',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1247,
@@ -163,7 +159,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/jiu-jitsu-special.jpeg',
     alt: 'Two students grappling on the mat in blue and white gis, with Jiu Jitsu Special in white and blue brush lettering.',
     title: 'Jiu Jitsu Special',
-    tag: 'BJJ',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1024,
@@ -178,7 +173,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/muay-thai-special.jpeg',
     alt: 'A fighter in black gloves and Muay Thai shorts throwing a punch at the camera, with Muay Thai Special in white and red brush lettering.',
     title: 'Muay Thai Special',
-    tag: 'Muay Thai',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1024,

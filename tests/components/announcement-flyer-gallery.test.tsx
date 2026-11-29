@@ -20,7 +20,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/holiday-closure.jpg',
     alt: 'The gym is closed on Thanksgiving Day.',
     title: 'Holiday Closure',
-    tag: 'Closure',
     date: 'November 26',
     category: 'Closures',
     width: 1200,
@@ -31,7 +30,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/open-mat-night.jpg',
     alt: 'Open mat night, Friday at 7 PM, all belts welcome.',
     title: 'Open Mat Night',
-    tag: 'BJJ',
     date: 'Every Friday',
     category: 'Events',
     width: 1200,
@@ -42,7 +40,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/summer-special.jpg',
     alt: 'Summer special: $60 to get started.',
     title: 'Summer Special',
-    tag: 'Karate',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1200,
@@ -53,7 +50,6 @@ const flyers: AnnouncementFlyer[] = [
     src: '/announcements/beginner-special.jpg',
     alt: 'Two students grappling in blue and white gis.',
     title: 'Beginner Special',
-    tag: 'BJJ',
     date: NO_END_DATE,
     category: 'Promos',
     width: 1200,
@@ -271,7 +267,7 @@ describe('AnnouncementFlyerGallery', () => {
       const body = special.getByRole('heading', { name: 'Beginner Special' }).parentElement!;
       expect(body).toHaveTextContent(
         new RegExp(
-          `^Beginner Special\\$130 to get startedIncludes a jiu jitsu gi and two private lessonsAdults, ages 16 and upCall to make an appointment: ${site.phone.replace(/[()]/g, '\\$&')}No end date listedBJJView`,
+          `^Beginner Special\\$130 to get startedIncludes a jiu jitsu gi and two private lessonsAdults, ages 16 and upCall to make an appointment: ${site.phone.replace(/[()]/g, '\\$&')}No end date listedView`,
         ),
       );
     });
@@ -289,7 +285,7 @@ describe('AnnouncementFlyerGallery', () => {
       expect(heading.nextElementSibling).toContainElement(closure.getByText('November 26'));
       const body = heading.parentElement!;
       expect(body.querySelectorAll('p, li, dd')).toHaveLength(0);
-      expect(body).toHaveTextContent(/^Holiday ClosureNovember 26ClosureView/);
+      expect(body).toHaveTextContent(/^Holiday ClosureNovember 26View/);
     });
 
     // A line such as who may attend is part of what the flyer says, so it
@@ -314,7 +310,7 @@ describe('AnnouncementFlyerGallery', () => {
         name: 'Members Night',
       }).parentElement!;
       expect(body).toHaveTextContent(
-        /^Members NightMembers & guests onlyThursday, December 178:10 - 9:10 PMEvery FridayBJJView/,
+        /^Members NightMembers & guests onlyThursday, December 178:10 - 9:10 PMEvery FridayView/,
       );
 
       await user.click(screen.getByRole('button', { name: 'Enlarge Members Night' }));
@@ -355,7 +351,7 @@ describe('AnnouncementFlyerGallery', () => {
       ).toEqual(['7:00 PM BJJ (Fite Nite)']);
       const body = week.getByRole('heading', { name: 'Holiday Week' }).parentElement!;
       expect(body).toHaveTextContent(
-        /^Holiday WeekMonday, November 237:00 AM BJJ6:00 PM HaganahTuesday, November 247:00 PM BJJ \(Fite Nite\)Every FridayBJJView/,
+        /^Holiday WeekMonday, November 237:00 AM BJJ6:00 PM HaganahTuesday, November 247:00 PM BJJ \(Fite Nite\)Every FridayView/,
       );
     });
 

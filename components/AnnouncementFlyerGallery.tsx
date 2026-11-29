@@ -15,7 +15,6 @@ export type AnnouncementFlyer = {
   src: string;
   alt: string;
   title: string;
-  tag: string;
   /**
    * When the flyer runs, as the card's date row prints it. A promo that names
    * no expiry says `NO_END_DATE`, which is a statement that there is nothing to
@@ -403,16 +402,8 @@ export function AnnouncementFlyerGallery({ flyers }: AnnouncementFlyerGalleryPro
                   {flyer.title}
                 </h3>
                 <FlyerDetails flyer={flyer} />
-                {/*
-                  The tag sits in this row rather than over the image, where it
-                  covered whatever the flyer printed in its top-left corner -
-                  on the December 2026 calendar, the gym's address block.
-                */}
                 <div className="mt-2 flex items-center justify-between gap-3">
                   <span className="text-xs font-semibold text-black/60">{flyer.date}</span>
-                  <span className="ml-auto shrink-0 bg-sand px-2.5 py-1 text-[10px] font-extrabold uppercase tracking-[0.18em] text-ember">
-                    {flyer.tag}
-                  </span>
                   <button
                     type="button"
                     onClick={() => openFlyer(flyer.id)}
