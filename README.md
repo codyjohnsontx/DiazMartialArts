@@ -85,6 +85,7 @@ Most editable content is in `content/`:
 - `content/programs.ts`
 - `content/coaches.ts`
 - `content/faq.ts`
+- `content/pricing.ts` (the membership plans on `/pricing`)
 - `content/dice.ts` (the jiu jitsu dice faces on `/dice`, each with the YouTube video it plays)
 - `content/schedule.ts`
 - `content/upcoming.ts` (fallback list)
@@ -93,6 +94,7 @@ Announcement flyers are the exception: each flyer's entry is authored in the
 `flyers` list in `app/announcements/page.tsx`, and its image lives in
 `public/announcements/`. The comment above that list explains which fields to
 fill from the flyer and what else moves when a dated flyer retires.
+`content/announcements.ts` holds only a shared date placeholder, not flyers.
 
 Editing the head instructor's rank line, bio or credentials in
 `content/coaches.ts` also means updating the copy of them recorded verbatim in
