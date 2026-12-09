@@ -167,7 +167,7 @@ marking work complete or CI fails on unformatted files.
   100, so `text-white/72` is inert; `saturate-125` is inert the same way because
   the saturate scale is 0/50/100/150/200. Use a scale value or the arbitrary
   form (`text-white/[0.72]`, `saturate-[1.25]`), and confirm a new utility
-  actually emits by grepping the generated CSS under `.next/static/css` (the
+  actually emits by grepping the generated CSS under `.next/static` (the
   filename is a content hash and changes every build) or the stylesheet URL the
   page loads. `tests/unit/tailwindOpacity.test.ts` fails on any off-scale
   opacity value. When the guard trips, fix the class, not the config: adding the
@@ -345,13 +345,14 @@ marking work complete or CI fails on unformatted files.
   a number belongs only where a test reproduces it and everything else is prose
   about mechanism.
 
-- `npx tsc --noEmit` also checks `.next/types/**/*.ts` (see `tsconfig.json`),
-  and that directory is only rewritten when `next build` or `next dev` starts.
-  After deleting or renaming a route, `tsc` therefore fails on a
-  `.next/types/app/...` file that "cannot find module" the removed page until
-  the next `npm run build` or `npm run dev`. That is not a source error:
-  rebuild, restart dev, or delete `.next/types` before treating it as one. CI
-  never sees it because each run starts from a clean checkout.
+- `npx tsc --noEmit` also checks `.next/types/**/*.ts` and
+  `.next/dev/types/**/*.ts` (see `tsconfig.json`). `next build` rewrites only
+  the first and `next dev` only the second, each when it starts. After
+  deleting or renaming a route, `tsc` therefore fails on a `types/app/...` file
+  in either directory that "cannot find module" the removed page. That is not
+  a source error: run `npm run build` for a stale `.next/types`, restart
+  `npm run dev` for a stale `.next/dev/types`, or delete both before treating
+  it as one. CI never sees it because each run starts from a clean checkout.
 
 - Text contrast on a flat surface here is a nominal check: `body` is flat
   `#ffffff` and the light panels are flat tokens (`sand`, `clay`,
