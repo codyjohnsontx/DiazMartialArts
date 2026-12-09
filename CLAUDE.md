@@ -242,8 +242,9 @@ marking work complete or CI fails on unformatted files.
   route table), so a client component that reads the clock while rendering
   (`new Date()` in a `useState` initialiser or the render body) ships the
   build's clock in the HTML and hydrates against the visitor's. React then
-  reports error 425 and, as the root `app/loading.tsx` Suspense boundary gives
-  up, 422, and the whole page re-renders on the client. Read the clock only
+  reports a hydration mismatch as a recoverable error, the root
+  `app/loading.tsx` Suspense boundary gives up, and the whole page re-renders
+  on the client. Read the clock only
   after mount and render the same time-free markup on both sides;
   `components/HomeUpcomingClasses.tsx` is the worked example. Testing Library's
   `render()` never sees a mismatch: prove it the way
