@@ -1,6 +1,17 @@
+import { createRequire } from 'node:module';
+
 import type { Metadata } from 'next';
-import { accumulateMetadata, type MetadataItems } from 'next/dist/lib/metadata/resolve-metadata';
+import type { MetadataItems } from 'next/dist/lib/metadata/resolve-metadata';
+import { addHookAliases } from 'next/dist/server/require-hook';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+
+// Next's metadata resolver opens with `require('server-only')`, a module only
+// Next's own runtime can resolve. Register the same alias Next does when it runs
+// unbundled, then load the resolver, which is why it is imported dynamically.
+addHookAliases([
+  ['server-only', createRequire(import.meta.url).resolve('next/dist/compiled/server-only/empty')],
+]);
+const { accumulateMetadata } = await import('next/dist/lib/metadata/resolve-metadata');
 
 // app/layout.tsx loads its Google font through next/font/google, whose module is
 // empty outside the Next build pipeline, so give it the shape the layout reads.
@@ -90,18 +101,17 @@ describe('rendered page titles', () => {
     const items: MetadataItems =
       pathname === '/'
         ? [
-            [layout, null, null],
-            [page, null, null],
+            [layout, null],
+            [page, null],
           ]
         : [
-            [layout, null, null],
-            [null, null, null],
-            [page, null, null],
+            [layout, null],
+            [null, null],
+            [page, null],
           ];
-    const resolved = await accumulateMetadata(items, {
-      pathname,
+    const resolved = await accumulateMetadata(pathname, items, Promise.resolve(pathname), {
       trailingSlash: false,
-      isStandaloneMode: false,
+      isStaticMetadataRouteFile: false,
     });
     return resolved.title?.absolute ?? '';
   }

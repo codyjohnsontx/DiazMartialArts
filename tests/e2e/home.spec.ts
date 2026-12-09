@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 
 import { formatCountdown, getUpcomingClassBlocks } from '@/lib/classSchedule';
 import { imageSize } from '../fixtures/imageSize';
-import { waitForHydration } from '../fixtures/hydration';
+import { waitForHydration, waitForPageContent } from '../fixtures/hydration';
 import { fetchServedImage } from '../fixtures/servedImage';
 
 /**
@@ -12,9 +12,9 @@ import { fetchServedImage } from '../fixtures/servedImage';
  * `load` does not fire until every subresource has, and on this page the last
  * one is always the hero photo: `next/image` routes `/bjj.jpg` through the
  * on-demand optimizer, which re-encodes it per request in `next start` as well
- * as `next dev` - `next build` pre-generates no variants - and with the
- * optional `sharp` package absent that work falls to a WebAssembly encoder.
- * Measured on this page with a cold image cache: the hero request took 1179ms
+ * as `next dev` - `next build` pre-generates no variants. Measured on Next 14,
+ * whose optimizer had no `sharp` and fell back to a WebAssembly encoder, on this
+ * page with a cold image cache: the hero request took 1179ms
  * of an 1181ms `load` at a load average of 18, and 4134ms of a 4206ms `load` at
  * 39, against a `domcontentloaded` of 131ms either way. So the default `goto`
  * quietly put a decode deadline on every test in this file, exactly one of
@@ -32,6 +32,7 @@ const DOM_READY = { waitUntil: 'domcontentloaded' } as const;
 test.describe('Home page', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/', DOM_READY);
+    await waitForPageContent(page);
   });
 
   test('title contains site name', async ({ page }) => {
@@ -56,7 +57,7 @@ test.describe('Home page', () => {
     await expect(heroImage).toHaveAttribute('fetchpriority', 'high');
 
     // Deliberately not `complete`/`naturalWidth`: those wait on the optimizer's
-    // WebAssembly encoder, whose cost is the box's rather than the page's (see
+    // encoder, whose cost is the box's rather than the page's (see
     // the note at the top of this file). Fetch the underlying file instead,
     // which says that the hero's source is served and really is an image, and
     // says which file when it is not.

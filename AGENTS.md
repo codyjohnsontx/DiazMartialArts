@@ -167,7 +167,7 @@ marking work complete or CI fails on unformatted files.
   100, so `text-white/72` is inert; `saturate-125` is inert the same way because
   the saturate scale is 0/50/100/150/200. Use a scale value or the arbitrary
   form (`text-white/[0.72]`, `saturate-[1.25]`), and confirm a new utility
-  actually emits by grepping the generated CSS under `.next/static/css` (the
+  actually emits by grepping the generated CSS under `.next/static` (the
   filename is a content hash and changes every build) or the stylesheet URL the
   page loads. `tests/unit/tailwindOpacity.test.ts` fails on any off-scale
   opacity value. When the guard trips, fix the class, not the config: adding the
@@ -201,12 +201,14 @@ marking work complete or CI fails on unformatted files.
   The `normaliseConfiguredSiteUrl` docblock in `lib/env.ts` holds the rationale
   and `tests/unit/siteUrl.test.ts` guards it.
 - `next/image` optimises on request in `next dev` and `next start` alike -
-  `next build` does not pre-generate those variants - and with the optional
-  `sharp` package absent the optimiser falls back to a WebAssembly encoder whose
-  worker pool is only `min(cpus - 1, 6)` wide, so a small CI runner encodes a
-  page's variants roughly one at a time - tens of seconds cold for a feed of a
-  dozen flyers. An end-to-end test that waits for an image to decode therefore
-  asserts how busy the box is: deadlines of 5s, 20s and 90s each failed in CI,
+  `next build` does not pre-generate those variants. The measurements below
+  date from Next 14, which had no `sharp` and fell back to a WebAssembly
+  encoder whose worker pool is only `min(cpus - 1, 6)` wide, so a small CI
+  runner encoded a page's variants roughly one at a time - tens of seconds cold
+  for a feed of a dozen flyers. Next 16 installs `sharp`, which is much faster,
+  but the encode is still per request and still the box's cost. An
+  end-to-end test that waits for an image to decode therefore asserts how busy
+  the box is: deadlines of 5s, 20s and 90s each failed in CI,
   every time on all three attempts. Assert instead that the referenced file is
   served and is a readable image - the note in `tests/e2e/public-pages.spec.ts`
   owns the measurement and the reasoning, and the header reader is
@@ -240,8 +242,9 @@ marking work complete or CI fails on unformatted files.
   route table), so a client component that reads the clock while rendering
   (`new Date()` in a `useState` initialiser or the render body) ships the
   build's clock in the HTML and hydrates against the visitor's. React then
-  reports error 425 and, as the root `app/loading.tsx` Suspense boundary gives
-  up, 422, and the whole page re-renders on the client. Read the clock only
+  reports a hydration mismatch as a recoverable error, the root
+  `app/loading.tsx` Suspense boundary gives up, and the whole page re-renders
+  on the client. Read the clock only
   after mount and render the same time-free markup on both sides;
   `components/HomeUpcomingClasses.tsx` is the worked example. Testing Library's
   `render()` never sees a mismatch: prove it the way
@@ -250,10 +253,10 @@ marking work complete or CI fails on unformatted files.
   `onRecoverableError` spied. `next dev` renders per request on the dev
   server's clock, which agrees with the browser's at the moment of the visit,
   so in the e2e suite the mismatch only appears with the browser clock moved,
-  which `tests/e2e/home.spec.ts` does through `page.clock`. Note also
-  that `next dev` and `next build`/`next start` share `.next`: starting the dev
-  server beside a production server makes every chunk 500 and React never
-  runs, so reproduce production-only hydration issues with dev stopped.
+  which `tests/e2e/home.spec.ts` does through `page.clock`. Since Next 16,
+  `next dev` writes to `.next/dev` rather than sharing `.next` with
+  `next build`/`next start`, so a dev server no longer breaks a production
+  server running beside it.
 
 - Class times are the gym's, on America/Chicago, and `lib/schoolTime.ts` holds
   that zone and its wall-clock arithmetic. The coming-up class
@@ -343,13 +346,14 @@ marking work complete or CI fails on unformatted files.
   a number belongs only where a test reproduces it and everything else is prose
   about mechanism.
 
-- `npx tsc --noEmit` also checks `.next/types/**/*.ts` (see `tsconfig.json`),
-  and that directory is only rewritten when `next build` or `next dev` starts.
-  After deleting or renaming a route, `tsc` therefore fails on a
-  `.next/types/app/...` file that "cannot find module" the removed page until
-  the next `npm run build` or `npm run dev`. That is not a source error:
-  rebuild, restart dev, or delete `.next/types` before treating it as one. CI
-  never sees it because each run starts from a clean checkout.
+- `npx tsc --noEmit` also checks `.next/types/**/*.ts` and
+  `.next/dev/types/**/*.ts` (see `tsconfig.json`). `next build` rewrites only
+  the first and `next dev` only the second, each when it starts. After
+  deleting or renaming a route, `tsc` therefore fails on a `types/app/...` file
+  in either directory that "cannot find module" the removed page. That is not
+  a source error: run `npm run build` for a stale `.next/types`, restart
+  `npm run dev` for a stale `.next/dev/types`, or delete both before treating
+  it as one. CI never sees it because each run starts from a clean checkout.
 
 - Text contrast on a flat surface here is a nominal check: `body` is flat
   `#ffffff` and the light panels are flat tokens (`sand`, `clay`,

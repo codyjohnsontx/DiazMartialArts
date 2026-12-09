@@ -72,6 +72,10 @@ function duplicateHostRedirect() {
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  agentRules: false,
+  experimental: {
+    agentUpgrade: false,
+  },
 
   // Member login moved to the separate Diaz on Demand app. These paths are kept
   // as real HTTP redirects so old links and bookmarks do not 404.

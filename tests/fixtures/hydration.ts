@@ -1,4 +1,4 @@
-/** Shared Playwright waits for React hydration. No Next.js imports. */
+/** Shared Playwright waits for React rendering and hydration. No Next.js imports. */
 
 import type { Page } from '@playwright/test';
 
@@ -25,4 +25,18 @@ export async function waitForHydration(page: Page, selector: string) {
 
 export async function waitForMenuToggleHydration(page: Page) {
   await waitForHydration(page, 'button[aria-label="Toggle menu"]');
+}
+
+/**
+ * Waits for the page's own content to replace the root app/loading.tsx
+ * fallback. Under `next dev` a page streams in after that fallback has painted,
+ * and React 19 holds a streamed Suspense boundary back for about 300ms after
+ * the previous reveal (until 2.3s when it lands just after the 2s mark). Until
+ * then the content sits in a hidden node appended to <body>, outside <main>, so
+ * a `main` locator counts nothing, an unscoped one finds the hidden copy, and a
+ * layout measurement reads zeros or passes vacuously. A production build
+ * reveals these pages before first paint, so only the dev server needs this.
+ */
+export async function waitForPageContent(page: Page) {
+  await page.locator('main h1').first().waitFor();
 }

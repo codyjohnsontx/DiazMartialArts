@@ -24,8 +24,8 @@ export function HomeUpcomingClasses() {
   // The home page is prerendered at build time, so a `new Date()` taken during
   // render is the build's clock on the server and the visitor's clock in the
   // browser. The two agree only within the build's own minute; at any other
-  // time the countdown text differs and React reports a hydration mismatch
-  // (error 425) and drops the whole page to client rendering (error 422). The
+  // time the countdown text differs, React reports a hydration mismatch as a
+  // recoverable error and drops the whole page to client rendering. The
   // clock is therefore read only after mount, and the first render on both
   // sides is the same time-free shell. tests/components/home-upcoming-classes.test.tsx
   // hydrates a build-time render at a later time to keep it that way.
