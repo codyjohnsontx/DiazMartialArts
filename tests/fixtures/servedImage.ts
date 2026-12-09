@@ -10,7 +10,7 @@ import { expect, type APIRequestContext } from '@playwright/test';
  * `next/image` rewrites a src into `/_next/image?url=<path>&w=..&q=..`, so the
  * path the site is actually responsible for is that `url` parameter; anything
  * else is already the path. Fetching that rather than the optimized URL is what
- * keeps this check off the optimizer's WebAssembly encoder, whose throughput is
+ * keeps this check off the optimizer's encoder, whose throughput is
  * a property of the box rather than of the page - see the notes at the top of
  * tests/e2e/home.spec.ts and in tests/e2e/public-pages.spec.ts.
  *

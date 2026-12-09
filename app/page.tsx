@@ -81,7 +81,10 @@ export default function HomePage() {
               src="/bjj.jpg"
               alt=""
               fill
-              priority
+              // `preload` replaces Next 16's deprecated `priority`, which also
+              // set the high fetch priority that now has to be asked for.
+              preload
+              fetchPriority="high"
               sizes="100vw"
               className="object-cover object-[38%_55%] saturate-[1.25]"
             />

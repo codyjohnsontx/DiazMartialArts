@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
-import { useEffect, useMemo, useState } from 'react';
+import { useMemo } from 'react';
 
 import { Placeholder } from '@/components/Placeholder';
 import { type Program, type ProgramTag, programs } from '@/content/programs';
@@ -67,12 +67,7 @@ export function ProgramsContentWithFilter() {
 export function ProgramsContent({ tag }: { tag: string | null }) {
   const pathname = usePathname();
   const router = useRouter();
-  const initial = parseTag(tag);
-  const [filter, setFilter] = useState<'All' | ProgramTag>(initial);
-
-  useEffect(() => {
-    setFilter(parseTag(tag));
-  }, [tag]);
+  const filter = parseTag(tag);
 
   const filtered = useMemo<Program[]>(
     () => (filter === 'All' ? programs : programs.filter((p) => p.tag === filter)),
@@ -81,7 +76,7 @@ export function ProgramsContent({ tag }: { tag: string | null }) {
 
   function updateFilter(next: 'All' | ProgramTag) {
     // The URL is the only thing this writes, so a filtered view stays shareable
-    // and `filter` keeps one writer - the effect above, fed by the `tag` prop.
+    // and `filter` has one source - the `tag` prop it is derived from above.
     // The push is what produces that prop: the mounted component is always
     // ProgramsContentWithFilter, which reads the search params.
     router.push(next === 'All' ? pathname : `${pathname}?tag=${encodeURIComponent(next)}`, {

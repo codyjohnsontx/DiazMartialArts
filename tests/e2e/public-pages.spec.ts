@@ -1,7 +1,7 @@
 import { test, expect } from '@playwright/test';
 
 import { site } from '@/content/site';
-import { waitForHydration } from '../fixtures/hydration';
+import { waitForHydration, waitForPageContent } from '../fixtures/hydration';
 import { imageSize } from '../fixtures/imageSize';
 import { fetchServedImage } from '../fixtures/servedImage';
 import { PUBLIC_PAGES } from '../fixtures/site';
@@ -251,6 +251,7 @@ test.describe('Announcements page details', () => {
       test.skip(testInfo.project.name === 'Mobile', 'This block sets its own viewports.');
       await page.setViewportSize({ width, height: 900 });
       await page.goto('/announcements');
+      await waitForPageContent(page);
       const doc = await page.evaluate(async () => {
         // Measuring before the webfont settles would size the heading off
         // fallback metrics, which are not the ones this page renders in.
@@ -290,6 +291,7 @@ test.describe('Announcements page details', () => {
     request,
   }) => {
     await page.goto('/announcements');
+    await waitForPageContent(page);
 
     // The regular weekly class timetable reads as current operating hours, so
     // it belongs on /schedule alone and the feed must not carry a competing
@@ -306,11 +308,12 @@ test.describe('Announcements page details', () => {
     //
     // next/image routes every flyer through the on-demand optimizer, which
     // re-encodes it per request in `next dev` and in `next start` alike -
-    // `next build` does not pre-generate those variants. Without the optional
-    // `sharp` package installed the optimizer falls back to a WebAssembly
-    // encoder whose worker pool is `min(cpus - 1, 6)` wide, so on a small CI
-    // runner the whole page's variants encode more or less one at a time.
-    // Measured cold and serialized over the fourteen variants this page asked
+    // `next build` does not pre-generate those variants. On Next 14, which had
+    // no `sharp`, the optimizer fell back to a WebAssembly encoder whose worker
+    // pool is `min(cpus - 1, 6)` wide, so on a small CI runner the whole page's
+    // variants encoded more or less one at a time. Next 16 installs `sharp`,
+    // which is faster but still encodes per request on the same box. Measured
+    // on Next 14 cold and serialized over the fourteen variants this page asked
     // for when it carried thirteen flyers: ~12s on an idle developer machine
     // and ~27s with the CPU contended, and the feed is content, so its length
     // moves. A flyer scrolled into view queues behind whatever is already
@@ -357,6 +360,7 @@ test.describe('Announcements page details', () => {
     page,
   }) => {
     await page.goto('/announcements');
+    await waitForPageContent(page);
 
     const cards = page.locator('main article');
     const cardCount = await cards.count();
@@ -393,6 +397,7 @@ test.describe('Announcements page details', () => {
     // tests/components/announcement-flyer-gallery.test.tsx, where the feed is a
     // fixture rather than whatever is running this month.
     await page.goto('/announcements');
+    await waitForPageContent(page);
 
     const articles = page.locator('main article');
     const emptyState = page.getByText(/No announcements in this category/i);

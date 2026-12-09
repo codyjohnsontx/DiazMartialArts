@@ -201,12 +201,14 @@ marking work complete or CI fails on unformatted files.
   The `normaliseConfiguredSiteUrl` docblock in `lib/env.ts` holds the rationale
   and `tests/unit/siteUrl.test.ts` guards it.
 - `next/image` optimises on request in `next dev` and `next start` alike -
-  `next build` does not pre-generate those variants - and with the optional
-  `sharp` package absent the optimiser falls back to a WebAssembly encoder whose
-  worker pool is only `min(cpus - 1, 6)` wide, so a small CI runner encodes a
-  page's variants roughly one at a time - tens of seconds cold for a feed of a
-  dozen flyers. An end-to-end test that waits for an image to decode therefore
-  asserts how busy the box is: deadlines of 5s, 20s and 90s each failed in CI,
+  `next build` does not pre-generate those variants. The measurements below
+  date from Next 14, which had no `sharp` and fell back to a WebAssembly
+  encoder whose worker pool is only `min(cpus - 1, 6)` wide, so a small CI
+  runner encoded a page's variants roughly one at a time - tens of seconds cold
+  for a feed of a dozen flyers. Next 16 installs `sharp`, which is much faster,
+  but the encode is still per request and still the box's cost. An
+  end-to-end test that waits for an image to decode therefore asserts how busy
+  the box is: deadlines of 5s, 20s and 90s each failed in CI,
   every time on all three attempts. Assert instead that the referenced file is
   served and is a readable image - the note in `tests/e2e/public-pages.spec.ts`
   owns the measurement and the reasoning, and the header reader is
@@ -250,10 +252,10 @@ marking work complete or CI fails on unformatted files.
   `onRecoverableError` spied. `next dev` renders per request on the dev
   server's clock, which agrees with the browser's at the moment of the visit,
   so in the e2e suite the mismatch only appears with the browser clock moved,
-  which `tests/e2e/home.spec.ts` does through `page.clock`. Note also
-  that `next dev` and `next build`/`next start` share `.next`: starting the dev
-  server beside a production server makes every chunk 500 and React never
-  runs, so reproduce production-only hydration issues with dev stopped.
+  which `tests/e2e/home.spec.ts` does through `page.clock`. Since Next 16,
+  `next dev` writes to `.next/dev` rather than sharing `.next` with
+  `next build`/`next start`, so a dev server no longer breaks a production
+  server running beside it.
 
 - Class times are the gym's, on America/Chicago, and `lib/schoolTime.ts` holds
   that zone and its wall-clock arithmetic. The coming-up class
