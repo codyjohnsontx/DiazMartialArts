@@ -85,7 +85,7 @@ export const coaches: Coach[] = [
         group: 'Grappling',
         entries: [
           {
-            rank: 'Brazilian Jiu-Jitsu - 2nd Degree Black Belt, Instructor Bars',
+            rank: 'Brazilian Jiu-Jitsu - 3rd Degree Black Belt, Instructor Bars',
             under: 'Frank "King" Webb / Coral Belt Cleber Luciano',
           },
         ],
