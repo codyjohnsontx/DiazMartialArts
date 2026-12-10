@@ -84,7 +84,7 @@ const CREDENTIAL_GROUPS = [
     group: 'Grappling',
     entries: [
       {
-        rank: 'Brazilian Jiu-Jitsu - 2nd Degree Black Belt, Instructor Bars',
+        rank: 'Brazilian Jiu-Jitsu - 3rd Degree Black Belt, Instructor Bars',
         under: 'under Frank "King" Webb / Coral Belt Cleber Luciano',
       },
     ],
