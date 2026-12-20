@@ -56,6 +56,11 @@ to this file in `docs/research/accessibility-baseline-scan/` so the scan can be 
 (contrast from pixels, image text alternatives) and `pages.json` (the page list).
 `violations.json` holds the raw axe violations.
 
+One version note for the plan: the scan ran on Node 22. `@axe-core/playwright` 4.14.1
+declares `engines.node >=22.12.0` in the npm registry (read 2026-12-20), and this
+repository's CI runs Node 20 with strict engine checking, so that exact version would
+not install there. 4.13.0 declares no Node requirement and bundles axe-core 4.13.
+
 ## Violations by page, rule and impact
 
 "Elements" is the number of elements axe flagged, at desktop width and at phone width.
