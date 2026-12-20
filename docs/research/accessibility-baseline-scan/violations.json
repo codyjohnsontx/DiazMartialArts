@@ -1,0 +1,2235 @@
+{
+ "scannedAt": "2026-12-20T09:23:40.942Z",
+ "engine": {
+  "name": "axe-core",
+  "version": "4.14.1"
+ },
+ "pages": [
+  {
+   "path": "/",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Martial Arts in San Marcos | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "wcag": true,
+     "nodes": [
+      {
+       "target": [
+        ".mt-0\\.5"
+       ],
+       "html": "<div class=\"mt-0.5 text-xs font-semibold text-black/50\">1h</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #7a7a7b, background color: #f4f4f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#7a7a7b",
+        "bgColor": "#f4f4f5",
+        "contrastRatio": 3.9,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.9 (foreground color: #7a7a7b, background color: #f4f4f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 21
+    }
+   ]
+  },
+  {
+   "path": "/programs",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Programs | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "wcag": true,
+     "nodes": [
+      {
+       "target": [
+        "a[href$=\"brazilian-jiu-jitsu\"]:nth-child(1) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"brazilian-jiu-jitsu\"]:nth-child(1) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"muay-thai-kickboxing\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"muay-thai-kickboxing\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"haganah\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"haganah\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"tkd-korean-karate\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"tkd-korean-karate\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(5) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(5) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"iptt-tactical\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"iptt-tactical\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"junior-black-belts\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"junior-black-belts\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(12) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(12) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "a[href$=\"brazilian-jiu-jitsu\"]:nth-child(1) > .p-7.flex-col.flex > .text-xl.leading-tight.tracking-tight"
+       ],
+       "html": "<h3 class=\"text-xl font-extrabold leading-tight tracking-tight sm:text-[22px]\">Brazilian Jiu Jitsu</h3>",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "data": null,
+       "message": "Heading order invalid"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 2
+    }
+   ]
+  },
+  {
+   "path": "/schedule",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Schedule | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "wcag21a",
+      "wcag253",
+      "EN-301-549",
+      "EN-9.2.5.3",
+      "RGAAv4",
+      "RGAA-6.1.5"
+     ],
+     "wcag": true,
+     "nodes": [
+      {
+       "target": [
+        "button[aria-label=\"Monday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Monday schedule\" aria-selected=\"true\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-ink text-sand\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Tuesday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Tuesday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Wednesday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Wednesday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Thursday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Thursday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Friday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Friday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Saturday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Saturday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        ".cursor-not-allowed"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Sunday schedule\" aria-selected=\"false\" disabled=\"\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink cursor-not-allowed opacity-40\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 14
+    }
+   ]
+  },
+  {
+   "path": "/coaches",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Coaches | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": []
+  },
+  {
+   "path": "/announcements",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Announcements | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        ".text-2xl"
+       ],
+       "html": "<h3 class=\"font-extrabold tracking-tight text-2xl\">December 2026 Calendar</h3>",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "data": null,
+       "message": "Heading order invalid"
+      }
+     ]
+    }
+   ],
+   "incomplete": []
+  },
+  {
+   "path": "/contact",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Contact | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": []
+  },
+  {
+   "path": "/faq",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "FAQ | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": []
+  },
+  {
+   "path": "/dice",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Jiu Jitsu Dice | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 9
+    }
+   ]
+  },
+  {
+   "path": "/pricing",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Pricing | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 18
+    }
+   ]
+  },
+  {
+   "path": "/privacy",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Privacy Policy | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "html"
+       ],
+       "html": "<html lang=\"en\" class=\"pXnFGG_variable\">",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "data": null,
+       "message": "Page must have a level-one heading"
+      }
+     ]
+    }
+   ],
+   "incomplete": []
+  },
+  {
+   "path": "/terms",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Terms of Service | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "html"
+       ],
+       "html": "<html lang=\"en\" class=\"pXnFGG_variable\">",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "data": null,
+       "message": "Page must have a level-one heading"
+      }
+     ]
+    }
+   ],
+   "incomplete": []
+  },
+  {
+   "path": "/programs/brazilian-jiu-jitsu",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Brazilian Jiu Jitsu in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/muay-thai-kickboxing",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Muay Thai · Boxing · Kickboxing in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/haganah",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Haganah in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/tkd-korean-karate",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "TKD Korean Karate in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    }
+   ]
+  },
+  {
+   "path": "/programs/filipino-martial-arts-jkd",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Filipino Martial Arts & JKD in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/iptt-tactical",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "I.P.T.T. Tactical in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    }
+   ]
+  },
+  {
+   "path": "/programs/beginner-lil-dragons",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Beginner Lil' Dragons in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/advanced-lil-dragons",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Advanced Lil' Dragons in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/beginner-juniors",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Beginner Juniors in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/advanced-juniors",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Advanced Juniors in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/junior-black-belts",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Junior Black Belts in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/programs/kids-brazilian-jiu-jitsu",
+   "viewport": "desktop",
+   "status": 200,
+   "title": "Kids Brazilian Jiu Jitsu in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    }
+   ]
+  },
+  {
+   "path": "/this-page-does-not-exist",
+   "viewport": "desktop",
+   "status": 404,
+   "title": "Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "html"
+       ],
+       "html": "<html lang=\"en\" class=\"pXnFGG_variable\">",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "data": null,
+       "message": "Page must have a level-one heading"
+      }
+     ]
+    }
+   ],
+   "incomplete": []
+  },
+  {
+   "path": "/",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Martial Arts in San Marcos | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "wcag": true,
+     "nodes": [
+      {
+       "target": [
+        ".mt-0\\.5"
+       ],
+       "html": "<div class=\"mt-0.5 text-xs font-semibold text-black/50\">1h</div>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.9 (foreground color: #7a7a7b, background color: #f4f4f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#7a7a7b",
+        "bgColor": "#f4f4f5",
+        "contrastRatio": 3.9,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.9 (foreground color: #7a7a7b, background color: #f4f4f5, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 23
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Programs | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "help": "Elements must meet minimum color contrast ratio thresholds",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright",
+     "tags": [
+      "cat.color",
+      "wcag2aa",
+      "wcag143",
+      "TTv5",
+      "TT13.c",
+      "EN-301-549",
+      "EN-9.1.4.3",
+      "ACT",
+      "RGAAv4",
+      "RGAA-3.2.1"
+     ],
+     "wcag": true,
+     "nodes": [
+      {
+       "target": [
+        "a[href$=\"brazilian-jiu-jitsu\"]:nth-child(1) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"brazilian-jiu-jitsu\"]:nth-child(1) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"muay-thai-kickboxing\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"muay-thai-kickboxing\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"haganah\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"haganah\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"tkd-korean-karate\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"tkd-korean-karate\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(5) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(5) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"iptt-tactical\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"iptt-tactical\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-lil-dragons\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"beginner-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"advanced-juniors\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"junior-black-belts\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        "a[href$=\"junior-black-belts\"] > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(12) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(1) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Ages</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      },
+      {
+       "target": [
+        ".hover\\:border-black\\/25.hover\\:shadow-sm.sm\\:grid-cols-\\[180px_1fr\\]:nth-child(12) > .p-7.flex-col.flex > .pt-3.gap-4.border-t > span:nth-child(2) > .text-black\\/50"
+       ],
+       "html": "<span class=\"text-black/50\">Level</span>",
+       "summary": "Fix any of the following:\n  Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1",
+       "data": {
+        "fgColor": "#808080",
+        "bgColor": "#ffffff",
+        "contrastRatio": 3.94,
+        "fontSize": "9.0pt (12px)",
+        "fontWeight": "normal",
+        "messageKey": null,
+        "expectedContrastRatio": "4.5:1"
+       },
+       "message": "Element has insufficient color contrast of 3.94 (foreground color: #808080, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+      }
+     ]
+    },
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "a[href$=\"brazilian-jiu-jitsu\"]:nth-child(1) > .p-7.flex-col.flex > .text-xl.leading-tight.tracking-tight"
+       ],
+       "html": "<h3 class=\"text-xl font-extrabold leading-tight tracking-tight sm:text-[22px]\">Brazilian Jiu Jitsu</h3>",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "data": null,
+       "message": "Heading order invalid"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 3
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/schedule",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Schedule | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "help": "Elements must have their visible text as part of their accessible name",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "wcag21a",
+      "wcag253",
+      "EN-301-549",
+      "EN-9.2.5.3",
+      "RGAAv4",
+      "RGAA-6.1.5"
+     ],
+     "wcag": true,
+     "nodes": [
+      {
+       "target": [
+        "button[aria-label=\"Monday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Monday schedule\" aria-selected=\"true\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-ink text-sand\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Tuesday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Tuesday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Wednesday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Wednesday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Thursday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Thursday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Friday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Friday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        "button[aria-label=\"Saturday schedule\"]"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Saturday schedule\" aria-selected=\"false\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      },
+      {
+       "target": [
+        ".cursor-not-allowed"
+       ],
+       "html": "<button type=\"button\" role=\"tab\" aria-label=\"Sunday schedule\" aria-selected=\"false\" disabled=\"\" class=\"border-r border-black/10 py-5 text-center last:border-r-0 bg-transparent text-ink cursor-not-allowed opacity-40\">",
+       "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name",
+       "data": null,
+       "message": "Text inside the element is not included in the accessible name"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 15
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/coaches",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Coaches | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/announcements",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Announcements | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "heading-order",
+     "impact": "moderate",
+     "help": "Heading levels should only increase by one",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/heading-order?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        ".text-2xl"
+       ],
+       "html": "<h3 class=\"font-extrabold tracking-tight text-2xl\">December 2026 Calendar</h3>",
+       "summary": "Fix any of the following:\n  Heading order invalid",
+       "data": null,
+       "message": "Heading order invalid"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/contact",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Contact | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/faq",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "FAQ | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/dice",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Jiu Jitsu Dice | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 10
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/pricing",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Pricing | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 19
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/privacy",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Privacy Policy | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "html"
+       ],
+       "html": "<html lang=\"en\" class=\"pXnFGG_variable\">",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "data": null,
+       "message": "Page must have a level-one heading"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/terms",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Terms of Service | Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "html"
+       ],
+       "html": "<html lang=\"en\" class=\"pXnFGG_variable\">",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "data": null,
+       "message": "Page must have a level-one heading"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/brazilian-jiu-jitsu",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Brazilian Jiu Jitsu in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/muay-thai-kickboxing",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Muay Thai · Boxing · Kickboxing in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/haganah",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Haganah in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/tkd-korean-karate",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "TKD Korean Karate in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/filipino-martial-arts-jkd",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Filipino Martial Arts & JKD in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/iptt-tactical",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "I.P.T.T. Tactical in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/beginner-lil-dragons",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Beginner Lil' Dragons in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/advanced-lil-dragons",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Advanced Lil' Dragons in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/beginner-juniors",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Beginner Juniors in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/advanced-juniors",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Advanced Juniors in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/junior-black-belts",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Junior Black Belts in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/programs/kids-brazilian-jiu-jitsu",
+   "viewport": "mobile",
+   "status": 200,
+   "title": "Kids Brazilian Jiu Jitsu in San Marcos, TX | Diaz Martial Arts",
+   "violations": [],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 4
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  },
+  {
+   "path": "/this-page-does-not-exist",
+   "viewport": "mobile",
+   "status": 404,
+   "title": "Diaz Martial Arts",
+   "violations": [
+    {
+     "id": "page-has-heading-one",
+     "impact": "moderate",
+     "help": "Page should contain a level-one heading",
+     "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/page-has-heading-one?application=playwright",
+     "tags": [
+      "cat.semantics",
+      "best-practice"
+     ],
+     "wcag": false,
+     "nodes": [
+      {
+       "target": [
+        "html"
+       ],
+       "html": "<html lang=\"en\" class=\"pXnFGG_variable\">",
+       "summary": "Fix all of the following:\n  Page must have a level-one heading",
+       "data": null,
+       "message": "Page must have a level-one heading"
+      }
+     ]
+    }
+   ],
+   "incomplete": [
+    {
+     "id": "color-contrast",
+     "impact": "serious",
+     "elements": 1
+    },
+    {
+     "id": "label-content-name-mismatch",
+     "impact": "serious",
+     "elements": 1
+    }
+   ]
+  }
+ ],
+ "reflowAt320": [
+  {
+   "path": "/",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/schedule",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/coaches",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/announcements",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/contact",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/faq",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/dice",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/pricing",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/privacy",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/terms",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/brazilian-jiu-jitsu",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/muay-thai-kickboxing",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/haganah",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/tkd-korean-karate",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/filipino-martial-arts-jkd",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/iptt-tactical",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/beginner-lil-dragons",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/advanced-lil-dragons",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/beginner-juniors",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/advanced-juniors",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/junior-black-belts",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/programs/kids-brazilian-jiu-jitsu",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  },
+  {
+   "path": "/this-page-does-not-exist",
+   "scrollWidth": 320,
+   "clientWidth": 320,
+   "elementsPastRightEdge": 0
+  }
+ ]
+}
