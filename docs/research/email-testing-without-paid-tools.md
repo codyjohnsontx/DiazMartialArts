@@ -71,7 +71,7 @@ CI in this repository runs Node 20 with strict engine checking switched on (`NPM
 Other free lint routes found:
 
 - **Mailpit's HTML check** (section 2) uses the same data and has an API endpoint, so it can be scripted, but it needs a Mailpit server running during the test [S16].
-- **`@jsx-email/doiuse-email`** 1.0.4 (published 2024-10) and **`doiuse-email`** 0.4.1 (published 2023-11) do the same job with older code and data [S5]. No reason to prefer them.
+- **`@jsx-email/doiuse-email`** 1.0.4 (published 2024-10) and **`doiuse-email`** 0.4.1 (published 2023-11) run the same check with older code and data [S5]. No reason to prefer them.
 - **React Email's preview toolbar** has a compatibility checker built on the same data [S23], but it is an interactive screen for a person, not something documented to run in CI [S23].
 
 ## 2. Free previews
