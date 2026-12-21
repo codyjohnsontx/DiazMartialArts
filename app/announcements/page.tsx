@@ -42,10 +42,12 @@ import { pageMetadata } from '@/lib/seo';
 // its date is not certain: it sits in the row below the 28th with no arrow.
 // February's sits the same way, but its arrows point up to the 25th.
 //
-// January's and February's side panels preview the month after, and those
-// previews are left out because that month's own calendar is on this page and
-// does not always agree with them. March's April notes are kept, since no April
-// calendar is posted yet.
+// January's and February's side panels preview the month after, and for these
+// three calendars those previews are left out because that month's own
+// calendar is on this page and does not always agree with them. March's April
+// notes are kept, since no April calendar is posted yet. The December 2026
+// calendar's January 2027 entry predates the January calendar and stays
+// as transcribed; it leaves with the December calendar after January 2.
 //
 // A dated flyer retires once its day has passed, and four places move with
 // it: its entry here, its image in public/announcements/, its entry in
