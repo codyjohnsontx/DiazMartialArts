@@ -70,11 +70,12 @@ export type UpcomingItem = {
 // day after, and stays listed until that day is over at the gym, while a timed
 // entry with an `end` finishes at that exact time.
 //
-// Current entries: taken from the December 2026 flyers on /announcements
-// (public/announcements/), each from the image it names. Fite Nite prints a
-// clock time, so its remaining nights are timed, at the gym's winter offset; the
-// rest print dates only and are all-day. The Christmas closure comes from the
-// December 2026 calendar, the one source that prints it.
+// Current entries: taken from the December 2026 to March 2027 flyers on
+// /announcements (public/announcements/), each from the image it names. Fite
+// Nite prints a clock time, so its remaining nights are timed, at the gym's
+// winter offset; the rest print dates only and are all-day. The Christmas
+// closure comes from the December 2026 calendar and the spring break closure
+// from the March 2027 calendar, each the one source that prints it.
 export const upcomingItems: UpcomingItem[] = [
   {
     id: 'fite-nite-2026-12-22',
@@ -110,5 +111,19 @@ export const upcomingItems: UpcomingItem[] = [
     start: '2027-01-04T00:00:00Z',
     allDay: true,
     notes: 'Regular schedule.',
+  },
+  {
+    id: 'black-stripe-progress-check-2027',
+    title: 'Black Stripe Progress Check',
+    start: '2027-01-27T00:00:00Z',
+    end: '2027-01-28T00:00:00Z',
+    allDay: true,
+  },
+  {
+    id: 'spring-break-closed-2027',
+    title: 'Closed for Spring Break',
+    start: '2027-04-01T00:00:00Z',
+    end: '2027-04-03T00:00:00Z',
+    allDay: true,
   },
 ];

@@ -86,6 +86,32 @@ const OFFER_LINES = [
   'Saturday, January 2',
   '20% off during your B-Day month',
   '4th: San Marcos Back to School',
+  // January 2027 calendar, with "Clear Up Week" corrected. The discount line is
+  // February's too. Retire after 31 January 2027, keeping the lines February
+  // shares.
+  'Clean Up Week',
+  'Thursday, January 14',
+  'Black Stripe Focus',
+  '20% off in your B-Day month',
+  // February 2027 calendar, with the 25th's "White Testing" corrected. Retire
+  // after 28 February 2027.
+  'Black Belt Excellence Sheet Due',
+  'Thursday, February 25',
+  'Stripe Testing (White)',
+  'Fite Nite During Regular Class',
+  // March 2027 calendar, the closure it runs into, and its April notes. Retire
+  // after 3 April 2027.
+  'Stripe Testing Intensity (Red)',
+  'Good Friday',
+  'Spring Break Schedule',
+  'Saturday, April 3',
+  'Closed for Spring Break',
+  '20% off in our Pro-Shop in your B-Day month',
+  '12-15: Black Belt Excellence Sheets Due',
+  '28-29: Stripe Testing (Green Stripe)',
+  // Black Stripe: "January 27th & 28th", "Progress Check". Retire after 28
+  // January 2027.
+  'Black Stripe Progress Check',
   // Fite Nite: "Time: 8:10 - 9:10 pm" on the 17th, "Time: 7 - 8 pm" on the
   // 22nd and 29th, and who may attend. Retire after 29 December 2026.
   '8:10 - 9:10 PM',
