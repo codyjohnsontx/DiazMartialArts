@@ -72,25 +72,10 @@ export type UpcomingItem = {
 //
 // Current entries: taken from the December 2026 flyers on /announcements
 // (public/announcements/), each from the image it names. Fite Nite prints a
-// clock time, so its three nights are timed, at the gym's winter offset; the
+// clock time, so its remaining nights are timed, at the gym's winter offset; the
 // rest print dates only and are all-day. The Christmas closure comes from the
-// December 2026 calendar, the one source that prints it. The Gold Stripe entry
-// spans the 16th and 17th, as both its flyer and the calendar do.
+// December 2026 calendar, the one source that prints it.
 export const upcomingItems: UpcomingItem[] = [
-  {
-    id: 'gold-stripe-performance-2026',
-    title: 'Gold Stripe Performance',
-    start: '2026-12-16T00:00:00Z',
-    end: '2026-12-17T00:00:00Z',
-    allDay: true,
-  },
-  {
-    id: 'fite-nite-2026-12-17',
-    title: 'Fite Nite',
-    start: '2026-12-17T20:10:00-06:00',
-    end: '2026-12-17T21:10:00-06:00',
-    notes: 'DMA students & special guest only.',
-  },
   {
     id: 'fite-nite-2026-12-22',
     title: 'Fite Nite',
