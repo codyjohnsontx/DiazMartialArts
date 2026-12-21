@@ -28,8 +28,7 @@ import { pageMetadata } from '@/lib/seo';
 // change" it means.
 //
 // The calendar's arrow from the 16th's Stripe Testing box carries testing on
-// to the 17th, so it spans testing over the 16th and 17th, in agreement with
-// the Gold Stripe flyer.
+// to the 17th, so it spans testing over the 16th and 17th.
 //
 // A dated flyer retires once its day has passed, and four places move with
 // it: its entry here, its image in public/announcements/, its entry in
@@ -82,16 +81,6 @@ const flyers: AnnouncementFlyer[] = [
         ],
       },
     ],
-  },
-  {
-    id: 'gold-stripe-performance-2026',
-    src: '/announcements/gold-stripe-performance-2026.jpg',
-    alt: 'Orange flyer with three black silhouettes of martial artists kicking, under Gold Stripe in outlined white letters, with the dates below and a dictionary definition of performance along the bottom.',
-    title: 'Gold Stripe Performance',
-    date: 'December 16 & 17, 2026',
-    category: 'Testings',
-    width: 1650,
-    height: 1275,
   },
   {
     id: 'fite-nite-december-2026',
