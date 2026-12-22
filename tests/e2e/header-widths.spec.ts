@@ -74,8 +74,9 @@ const MENU_BUTTON_WIDTHS = [768, 800, 820, 834, 891, 1023, 1024, 1034, 1035, 107
  * the row 15px less than the query sees, by up to 6px at 1024-1029. The card's
  * column now gives way instead (see the comment on the hero grid in
  * app/page.tsx), so the band is page content that fits like any other. This
- * runner uses overlay scrollbars, so it guards the grid rather than reproducing
- * that classic-scrollbar case.
+ * check does not guard that grid: under the overlay scrollbars used here the
+ * old row also fitted the document. "Hero card stays inside the hero row" in
+ * tests/e2e/home.spec.ts is what guards it.
  */
 const DOC_OVERFLOW_WIDTHS = MENU_BUTTON_WIDTHS;
 

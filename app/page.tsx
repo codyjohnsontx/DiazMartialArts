@@ -132,9 +132,9 @@ export default function HomePage() {
           }}
           aria-hidden="true"
         />
-        {/* The card column is minmax(0,1fr) and the card max-w-full, so the
-            card gives way when the row is short of room instead of running
-            past it. With `auto` minimums the 96px h1's longest word held the
+        {/* The card column is minmax(0,1fr) and the card a shrinkable flex
+            item, so the card gives way when the row is short of room instead
+            of running past it. With `auto` minimums the 96px h1's longest word held the
             lg left track at about 529px and the 390px card held the right, so
             below a layout width of about 1047px the row ran into its right
             padding; a classic scrollbar leaves the layout 15px narrower than
@@ -143,7 +143,9 @@ export default function HomePage() {
             a smaller scale: 92vw is measured from the window, scrollbar
             included, so with a classic scrollbar the card overran the layout
             below about 388px (5px at 320). Wherever there is room the card
-            is still min(92vw,390px), so 768px and up are unchanged. */}
+            is still min(92vw,390px): unchanged from 768 to 1023px, and again
+            from a layout width of about 1047px. Between the two it is
+            narrower than 390px, which is the fix. */}
         <div className="relative mx-auto grid w-full max-w-6xl grid-cols-[minmax(0,1fr)] items-center gap-12 px-4 py-16 sm:px-6 sm:py-20 lg:grid-cols-[1.15fr_minmax(0,1fr)] lg:gap-16 lg:px-8">
           <div>
             <h1 className="display text-5xl sm:text-7xl lg:text-[96px]">
