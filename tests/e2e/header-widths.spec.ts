@@ -67,24 +67,17 @@ const MENU_BUTTON_WIDTHS = [768, 800, 820, 834, 891, 1023, 1024, 1034, 1035, 107
 
 /**
  * The menu-button widths at which the whole document is worth measuring, which
- * is all of them below 1024. From 1024 the home page hero lays itself out as
- * the two-column `lg` grid under a 96px h1, and that h1's longest word is a
- * min-content floor under the first column, so on a platform whose fallback
- * face is wider than the one these widths were read on, the floor pushes the
- * fixed-width next-class card past the right edge and `/` scrolls sideways from
- * 1024 to about 1079. The Linux CI runner is such a platform and macOS is not.
- * That is page content, not the header: the header row itself fits at 1024 and
- * 1034 on all five pages, `/` is the only page that overflows, and the hero is
- * untouched by this fix, so the band overflows on `main` too. It is still
- * reported rather than fixed here, but the wide fallback face this blames it on
- * no longer applies: the body renders in Manrope now, a self-hosted file that
- * is byte-identical on macOS and on the Linux runner, so the reason recorded
- * here for excluding everything from 1024 up has gone, even though the
- * exclusion itself is left exactly as it stands and unexamined by that fix.
- * Whether it is still earned belongs to dma-header-size-from-content, which
- * already owns sizing this header from its own content.
+ * is all of them. This used to stop below 1024, because from there the home
+ * page hero's two-column `lg` grid let its 96px h1's longest word and the
+ * fixed-width next-class card together outgrow the row, and `/` scrolled
+ * sideways at the bottom of that band - under a classic scrollbar, which hands
+ * the row 15px less than the query sees, by up to 6px at 1024-1029. The card's
+ * column now gives way instead (see the comment on the hero grid in
+ * app/page.tsx), so the band is page content that fits like any other. This
+ * runner uses overlay scrollbars, so it guards the grid rather than reproducing
+ * that classic-scrollbar case.
  */
-const DOC_OVERFLOW_WIDTHS = MENU_BUTTON_WIDTHS.filter((width) => width < 1024);
+const DOC_OVERFLOW_WIDTHS = MENU_BUTTON_WIDTHS;
 
 /** Widths outside the band this fix moved, on either side of it. */
 const UNCHANGED_WIDTHS = [320, 375, 390, 767, 1100, 1440];
@@ -127,11 +120,8 @@ test.describe('Header fits its viewport', () => {
 
   /**
    * The document-level assertion, which is what a visitor actually feels. It is
-   * scoped to the widths where the header is the only thing that can overflow
-   * the page, and the edges of that scope are page content rather than the
-   * header. Above it, from 1024, the home page hero overflows for a reason of
-   * its own; see DOC_OVERFLOW_WIDTHS, which owns that exclusion. Widening this
-   * loop up into that band would fail for a reason this guard is not about.
+   * scoped to the menu-button widths, and the edges of that scope are page
+   * content rather than the header; DOC_OVERFLOW_WIDTHS owns that scope.
    *
    * Below the scope, neither page this note once named overflows any more. The
    * /announcements h1 was one unbreakable word wider than the viewport and now

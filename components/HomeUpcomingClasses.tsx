@@ -10,7 +10,7 @@ import { formatCountdown, getScheduleLabel, getUpcomingClassBlocks } from '@/lib
 // JavaScript keeps, so the copy has to stay true on its own.
 function UpcomingClassesShell({ headline }: { headline: string }) {
   return (
-    <div className="relative w-[min(92vw,390px)] border border-black/10 bg-sand p-5 shadow-lift">
+    <div className="relative w-[min(92vw,390px)] max-w-full border border-black/10 bg-sand p-5 shadow-lift">
       <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-bronze">Coming up</div>
       <div className="mt-2 text-lg font-extrabold tracking-tight">{headline}</div>
       <Link href="/schedule" className="mt-4 inline-block text-[13px] font-bold text-ember">
@@ -52,7 +52,7 @@ export function HomeUpcomingClasses() {
   }
 
   return (
-    <div className="relative w-[min(92vw,390px)] border border-black/10 bg-sand p-5 shadow-lift">
+    <div className="relative w-[min(92vw,390px)] max-w-full border border-black/10 bg-sand p-5 shadow-lift">
       <div className="flex items-center justify-between gap-4">
         <div className="text-[11px] font-bold uppercase tracking-[0.22em] text-bronze">
           Coming up
