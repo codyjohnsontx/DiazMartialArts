@@ -435,6 +435,61 @@ test.describe('Coming-up card fits the narrowest phones', () => {
 });
 
 /**
+ * The coming-up card ends inside the hero row's padding at every width.
+ *
+ * With `auto` track minimums the 96px h1 and the 390px card outgrew the row at
+ * the bottom of the `lg` band, and a 92vw card outgrew its column on phones.
+ * Under a classic scrollbar that scrolled the page sideways; under the overlay
+ * scrollbars used here the card only ran into the row's padding, so the
+ * document's scroll width reads the same either way. Measuring the card against
+ * the row's content edge fails in both cases.
+ */
+test.describe('Hero card stays inside the hero row', () => {
+  test.beforeEach(async ({ page }, testInfo) => {
+    test.skip(testInfo.project.name === 'Mobile', 'This spec sets its own viewports.');
+    await page.goto('/', DOM_READY);
+    await expect(page.getByText(/Starts in|Starting now/).first()).toBeVisible();
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+    });
+  });
+
+  const groups = {
+    'phone widths': [320, 360, 390],
+    '1020 to 1035px': Array.from({ length: 16 }, (_, i) => 1020 + i),
+    'tablet and desktop widths': [768, 1100, 1280, 1440],
+  };
+
+  for (const [name, widths] of Object.entries(groups)) {
+    test(`at ${name}`, async ({ page }) => {
+      const card = page.locator('section:has(h1) .shadow-lift').first();
+      for (const width of widths) {
+        await page.setViewportSize({ width, height: 900 });
+        await expect.poll(() => page.evaluate(() => window.innerWidth)).toBe(width);
+        const measured = await card.evaluate((el) => {
+          const row = el.closest('.grid') as HTMLElement;
+          const limit =
+            row.getBoundingClientRect().right - parseFloat(getComputedStyle(row).paddingRight);
+          const doc = document.documentElement;
+          return {
+            overhang: el.getBoundingClientRect().right - limit,
+            scrollWidth: doc.scrollWidth,
+            clientWidth: doc.clientWidth,
+          };
+        });
+        // The tolerance is only sub-pixel rounding.
+        expect
+          .soft(measured.overhang, `card runs past the hero row at ${width}px`)
+          .toBeLessThanOrEqual(0.5);
+        expect
+          .soft(measured.scrollWidth, `home scrolls sideways at ${width}px`)
+          .toBe(measured.clientWidth);
+      }
+    });
+  }
+});
+
+/**
  * The card's headline time stays on one line at every width.
  *
  * It sat in a `74px` grid track, and "7:00 AM" at 24px extrabold in Manrope is
